@@ -1,0 +1,25 @@
+{
+  "name": "swiss-trademark-deposit-global",
+  "version": "0.4.0",
+  "description": "Prepare a Swiss trademark filing with French goods and services wording, Nice classification and dated Swiss reference data.",
+  "author": {
+    "name": "Parsing Sàrl"
+  },
+  "keywords": [
+    "swiss",
+    "trademark",
+    "intellectual-property",
+    "switzerland",
+    "marques",
+    "IPI",
+    "Nice",
+    "WDL",
+    "Swissreg"
+  ],
+  "displayName": "Swiss Trademark Deposit",
+  "homepage": "https://trademarks.ogram.swiss/",
+  "repository": "https://github.com/self-tech-labs/swiss-trademark-deposit-claude",
+  "license": "MIT",
+  "icon": "./assets/ogram-logo.png",
+  "privacyPolicyUrl": "https://trademarks.ogram.swiss/privacy"
+}
